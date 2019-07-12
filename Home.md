@@ -1,1 +1,1 @@
-Welcome to the Prism Mod Wiki!
+Welcome to the Prism Mod Wiki! This is the homepage for the mod, which aims to document all additions to Terraria by the mod. The mod is so early in development, that any further creation of a wiki page would be fruitless, as any and all stats and items are subject to change at a moment's notice.
